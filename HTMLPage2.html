@@ -1,0 +1,188 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página sobre Mangos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #fff;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+        }
+
+        .contenido {
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+            animation: mover 5s infinite alternate;
+        }
+
+        @keyframes mover {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        iframe {
+            display: block;
+            margin: 20px auto;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenido">
+        <h1>El Mango: La fruta tropical</h1>
+        <p>
+            El mango es una fruta tropical originaria del sur de Asia, especialmente de la India,
+            donde se cultiva desde hace miles de años. Su sabor dulce y jugoso lo convierte en
+            uno de los frutos más apreciados en todo el mundo. Además, existen múltiples variedades
+            que se diferencian en tamaño, color y textura. El mango no solo es delicioso, sino que
+            también es altamente nutritivo y beneficioso para la salud. Su consumo se ha extendido
+            a todos los continentes gracias a su versatilidad en la cocina.
+        </p>
+        <img src="mango1.jpg" alt="Mangos">
+    </div>
+
+    <div class="contenido">
+        <p>
+            El mango es rico en vitaminas A y C, esenciales para fortalecer el sistema inmunológico
+            y mantener la piel saludable. También contiene fibra, que ayuda a mejorar la digestión
+            y prevenir problemas intestinales. Su pulpa anaranjada es fuente de antioxidantes que
+            combaten los radicales libres en el organismo. Además, el mango aporta minerales como
+            potasio y magnesio, fundamentales para el buen funcionamiento del cuerpo. Por estas
+            razones, se considera una fruta que combina sabor y salud en cada bocado.
+        </p>
+        <img src="mangoarbol1.jpg" alt="Árbol de mango">
+    </div>
+
+    <!-- Video de YouTube -->
+    <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/5yXdpVCmTGc"
+            title="Video sobre mangos" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+
+
+    <div class="contenido">
+        <p>
+            Además de consumirse fresco, el mango se utiliza en una gran variedad de preparaciones
+            culinarias. Se puede disfrutar en jugos, postres, ensaladas, salsas y hasta en platillos
+            salados. En muchos países, el mango es símbolo de abundancia y prosperidad. Su aroma
+            característico y su textura suave lo convierten en un ingrediente versátil y muy popular.
+            Gracias a su amplia disponibilidad, el mango se ha convertido en una fruta que une culturas
+            y tradiciones alrededor del mundo. Es, sin duda, un regalo de la naturaleza.
+        </p>
+        <img src="mangosplatillos1.jpg" alt="Platillos con mango">
+    </div>
+
+    <!-- Google Maps -->
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12041.123456789!2d-97.835!3d22.262!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x866f8f123456789%3A0x123456789abcdef!2sCiudad%20Madero%2C%20Tamaulipas!5e0!3m2!1ses!2smx!4v1700000000000"
+            width="600" height="450" allowfullscreen="" loading="lazy">
+    </iframe>
+
+    <h1 align=center>Ficha de datos</h1>
+    <FORM ACTION="mailto: rubimerazcareaga@gmail.com" METHOD="post" ENCTYPE="Text/plain" >
+        Nombre:
+        <Input type="Text" Name="Nombre" MaxLenght=15><p>
+
+            Primer apellido:
+            <Input type="Text" Name="Primer Apellido" MaxLenght=15>
+        <p>
+
+            Segundo apellido:
+            <Input type="Text" Name="Segundo Apellido" MaxLenght=15>
+        <p>
+
+            Domicilio:
+            <Input type="Text" Name="Domicilio" size=40 MaxLenght=30>
+        <p>
+
+            Sexo: &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp
+            Hombre: <INPUT Type="radio" Name="Sexe" Value="Hombre">
+            Mujer: <INPUT Type="Radio" Name="Sexo" Value="Mujer">
+        <P>
+
+            Película favorita: &nbsp &nbsp &nbsp &nbsp &nbsp &nbsp
+            Terminator: <INPUT Type="Checkbox" Name="Terminator" Value="Si">
+            El Banco Fantasma: <INPUT Type="Checkbox" Name="El Banco Fantasma" Value="Si">
+            Robocop: <INPUT Type="Checkbox" Name="Robocop" Value="Si">
+        <P>
+            <INPUT Type="Submit" Value="Enviar datos">
+            <INPUT Type="Reset" Values="Borrar datos">
+    </FORM>
+    
+        <H1 ALIGN=CENTER>Restaurante Aleman "El rincon"</H1>
+        <FORM ACTION="mailto:rubimerazcareaga@gmail" METHOD="post" ENCTYPE="Text/Plain">
+            Entrada (elija solo uno):<BR>
+            <SELECT Name="Entrada" size=1>
+                <OPTION Value="Ninguno">Ninguno</OPTION>
+                <OPTION Value="Ceviche">Ceviche</OPTION>
+                <OPTION Value="Copa">Copa</OPTION>
+                <OPTION Value="Leche de tigre">Leche de tigre</OPTION>
+                <OPTION Value="Papa a la huancaina">Papa a la huancaina</OPTION>
+                <OPTION Value="Sopa del dia">Sopa del dia</OPTION>
+            </SELECT><P>
+                Segundo (puede elegir más de uno):<BR>
+                <SELECT Name="Segundo" size=4 Multiple>
+                    <OPTION Value="Ninguno">Ninguno</OPTION>
+                    <OPTION Value="Hamburguesa">Hamburguesa</OPTION>
+                    <OPTION Value="Arroz chaufa">Arroz chaufa</OPTION>
+                    <OPTION Value="Arroz con pato">Arroz con pato</OPTION>
+                    <OPTION Value="Pizza">Pizza</OPTION>
+                    <OPTION Value="pescado">pescado</OPTION>
+                    <OPTION Value="Lomo">Lomo</OPTION>
+                    <OPTION Value="Tacos">Tacos</OPTION>
+                </SELECT>
+            <P>
+                Refresco (elija solo uno):<BR>
+                <SELECT Name="Refresco" size=1>
+                    <OPTION Value="Ninguno">Ninguno</OPTION>
+                    <OPTION Value="Inca Kola">Inca Kola</OPTION>
+                    <OPTION Value="Manzanilla">Manzanilla</OPTION>
+                    <OPTION Value="Refresco de maca">Refresco de maca</OPTION>
+                    <OPTION Value="coca" Selected>coca</OPTION>
+                </SELECT>
+            <P>
+                <INPUT Type="Submit" Value="Enviar datos"> <INPUT Type="Reset" Value="Borrar datos">
+        </FORM>
+        <h1 align=center>CUIDEMOS NUESTRO PLANETA</h1>
+        <FORM ACTION="mailto:rubimerazcareaga@gmail.com" METHOD="post" ENCTYPE="Text/Plain">
+            MI OPINION CON RESPECTO A LA CONTAMINACION ES:<P>
+<TEXTAREA Name="opinion" cols=30 rows=5>
+NO OLVIDES FIRMAR TU COMENTARIO.
+</TEXTAREA>
+            <P>
+                <INPUT Type="Submit" Value="Enviar datos">
+                <INPUT Type="Reset" Values="Borrar datos">
+        </FORM>
+
+
+    </body>
+</html>
